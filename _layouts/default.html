@@ -64,47 +64,59 @@ layout: compress
   <!-- homepage geader slider -->
     <script>
         jQuery(document).ready(function ($) {
-        
+          var $slider = $('#sliderSimple');
+          var $ul = $slider.find('ul');
+          var $slides = $ul.find('li');
+          var slideCount = $slides.length;
+          var slideWidth = 0;
+
+          function updateSliderSize() {
+            $slides.css({ width: '', height: '' });
+            slideWidth = $slider.parent().width();
+            var slideHeight = $slides.first().height();
+            $slider.css({ width: '100%', height: slideHeight });
+            $slides.css({ width: slideWidth, height: slideHeight });
+            $ul.css({ width: slideCount * slideWidth, height: slideHeight, marginLeft: -slideWidth });
+          }
+
+          if (slideCount > 0) {
+            updateSliderSize();
+            $(window).on('resize', updateSliderSize);
+
             setInterval(function () {
                 moveRight();
             }, 15000);
 
-          var slideCount = $('#sliderSimple ul li').length;
-          var slideWidth = $('#sliderSimple ul li').width();
-          var slideHeight = $('#sliderSimple ul li').height();
-          var sliderUlWidth = slideCount * slideWidth;
-          
-          $('#sliderSimple').css({ width: slideWidth, height: slideHeight });
-          
-          $('#sliderSimple ul').css({ width: sliderUlWidth, marginLeft: - slideWidth });
-          
             $('#sliderSimple ul li:last-child').prependTo('#sliderSimple ul');
 
             function moveLeft() {
-                $('#sliderSimple ul').animate({
+                $ul.animate({
                     left: + slideWidth
                 }, 300, function () {
                     $('#sliderSimple ul li:last-child').prependTo('#sliderSimple ul');
-                    $('#sliderSimple ul').css('left', '');
+                    $ul.css('left', '');
                 });
             };
 
             function moveRight() {
-                $('#sliderSimple ul').animate({
+                $ul.animate({
                     left: - slideWidth
                 }, 300, function () {
                     $('#sliderSimple ul li:first-child').appendTo('#sliderSimple ul');
-                    $('#sliderSimple ul').css('left', '');
+                    $ul.css('left', '');
                 });
             };
 
-            $('a.control_prev').click(function () {
+            $('a.control_prev').click(function (e) {
+                e.preventDefault();
                 moveLeft();
             });
 
-            $('a.control_next').click(function () {
+            $('a.control_next').click(function (e) {
+                e.preventDefault();
                 moveRight();
             });
+          }
         });    
 
       </script>
