@@ -856,3 +856,9 @@ a.control_next {
       font-size: 0.9em !important;
     }
 }
+
+.testimonials-slider .dt-sc-special-testimonial.custom-style .dt-sc-special-testimonial-images-holder .dt-sc-testimonial-image img {
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
