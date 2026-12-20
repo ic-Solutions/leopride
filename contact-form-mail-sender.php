@@ -15,10 +15,21 @@ $mail = new PHPMailer;
 
 if(isset($_POST['submit'])){
 
-    $name=$_POST['name']; // Get Name value from HTML Form
-    $phone=$_POST['phone'];  // Get Mobile No
-    $email=$_POST['email'];  // Get Email Value
-    $message=$_POST['message']; // Get Message Value
+    $name = trim((string) ($_POST['name'] ?? ''));
+    $phone = trim((string) ($_POST['phone'] ?? ''));
+    $email = trim((string) ($_POST['email'] ?? ''));
+    $whatsapp = trim((string) ($_POST['whatsapp'] ?? ''));
+    $state = trim((string) ($_POST['state'] ?? ''));
+    $course = trim((string) ($_POST['course'] ?? ''));
+    $message = trim((string) ($_POST['message'] ?? ''));
+    $courses = ['Neet UG', 'Neet PG', 'Neet SS', 'Engineering', 'Others'];
+    if ($name === '' || $phone === '' || !filter_var($email, FILTER_VALIDATE_EMAIL) || !in_array($course, $courses, true) || preg_match('/[\r\n]/', $name)) {
+        http_response_code(400);
+        exit('Please provide your name, a valid email, phone number and course.');
+    }
+    $safe = static function ($value) {
+        return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+    };
     //Create a new PHPMailer instance
 
 
@@ -26,7 +37,7 @@ if(isset($_POST['submit'])){
     //Tell PHPMailer to use SMTP - requires a local mail server
 
     //Server settings
-    $mail->SMTPDebug = SMTP::DEBUG_SERVER;                      // Enable verbose debug output
+    $mail->SMTPDebug = SMTP::DEBUG_OFF;
     $mail->isSMTP();                                            // Send using SMTP
     $mail->Host       = 'sg2plcpnl0113.prod.sin2.secureserver.net';        // Set the SMTP server to send through
     $mail->SMTPAuth   = true;                                   // Enable SMTP authentication
@@ -45,7 +56,12 @@ if(isset($_POST['submit'])){
     $mail->isHTML(true);    
     $mail->Subject = "Contact form submitted by $name"; // This is your subject
 
-    $mail->Body = "Hi $name, <br/> We have received the following details.<br /><br />Name: $name<br />Phone: $phone<br />Email: $email<br />Message: $message<br /><br />We will get back to you as soon as possible. In case you think we missed it, please call us at 9911203280<br /><br />Thanks<br />LeoPride Career Solutions<br />https://leopride.in";
+    $mail->Body = 'Hi ' . $safe($name) . ', <br/> We have received the following details.<br /><br />'
+        . 'Name: ' . $safe($name) . '<br />Phone: ' . $safe($phone)
+        . '<br />Email: ' . $safe($email) . '<br />WhatsApp number: ' . $safe($whatsapp)
+        . '<br />State: ' . $safe($state) . '<br />Course: ' . $safe($course)
+        . '<br />Comment: ' . nl2br($safe($message))
+        . '<br /><br />We will get back to you as soon as possible. In case you think we missed it, please call us at 9911203280<br /><br />Thanks<br />LeoPride Career Solutions<br />https://leopride.in';
     $mail->send();
     //header("Location: https://leopride.in/success.php");
     echo "<script>window.location = 'https://leopride.in/success.php'</script>";

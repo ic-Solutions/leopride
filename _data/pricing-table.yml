@@ -21,7 +21,7 @@ neet-ug:
     premium: Six <sup>#</sup><br>Sessions
 
   - title: Support Team
-    description: Navigating the complexities and hurdles of NEET counselling, the support teamstands as a pillar of strength, providing assistance with a compassionate touch.
+    description: Navigating the complexities and hurdles of NEET counselling, the support team stands as a pillar of strength, providing assistance with a compassionate touch.
     image: /assets\images\icons\Gear-UP-NEET.png
     mode: Online
     basic: true
@@ -32,7 +32,7 @@ neet-ug:
     image: /assets\images\icons\Exclusive-Webinars-by-Vipin-Bansal.png
     mode: Online
     basic: Two Sessions*
-    premium: Six<br>Sessions
+    premium: Six <sup>#</sup><br>Sessions
 
   - title: Application Filling
     description: Support in filling of application forms for AIQ, Deemed, ESI, AFMC, AIIMS, JIPMER & different state counselling.
@@ -73,7 +73,7 @@ neet-ug:
     description:
     features:
       - Predict your Rank based on your Expected Score.
-      - Colleges, Fees & Seats  |  Facts & Figures of NEET 2023.
+      - Colleges, Fees & Seats  |  Facts & Figures of NEET 2026.
       - Get E-Books on State Quota Counselling
     image: /assets\images\icons\Gear-UP-NEET.png
     mode: Online
@@ -81,7 +81,7 @@ neet-ug:
     premium: true
 
   - title: Rank Up NEET
-    description: <sup>(complimentary)</sup><br>Boost up your NEET Score and enhance final preparation for NEET 2024
+    description: <sup>(complimentary)</sup><br>Boost up your NEET Score and enhance final preparation for NEET 2027
     image: /assets\images\icons\Rank-UP-NEET.png
     mode: Online
     basic: true
@@ -89,7 +89,7 @@ neet-ug:
 
 neet-pg:
   - title: NEET ADVISOR <sub>(All in one Guide Book)</sub>
-    description: A comprehensive handbook which answer all questions on preparation, cut-off, fees and admission process through NEET.
+    description: A comprehensive handbook covering preparation, cut-off, fees and admission for M.D., M.S., diploma courses and DNB seats.
     image: /assets\images\icons\Medical-Mantra.png
     mode: Offline
     basic: true
@@ -110,7 +110,7 @@ neet-pg:
     premium: Six <sup>#</sup><br>Sessions
 
   - title: Support Team
-    description: Navigating the complexities and hurdles of NEET counselling, the support teamstands as a pillar of strength, providing assistance with a compassionate touch.
+    description: Navigating the complexities and hurdles of NEET counselling, the support team stands as a pillar of strength, providing assistance with a compassionate touch.
     image: /assets\images\icons\Gear-UP-NEET.png
     mode: Online
     basic: true
@@ -121,10 +121,10 @@ neet-pg:
     image: /assets\images\icons\Exclusive-Webinars-by-Vipin-Bansal.png
     mode: Online
     basic: Two Sessions*
-    premium: Six<br>Sessions
+    premium: Five <sup>#</sup><br>Sessions
 
   - title: Application Filling
-    description: Support in filling of application forms for AIQ, DNB, PG Diploma, Deemed ESI, AFMC & different state counselling.
+    description: Support in filling of application forms for AIQ, DNB, PG Diploma, Deemed, ESI, AFMC & different state counselling.
     image: /assets\images\icons\Application-Filling.png
     mode: Tele-Support /<br> At our office
     basic: false
@@ -162,7 +162,7 @@ neet-pg:
     description:
     features:
       - Predict your Rank based on your Expected Score.
-      - Colleges, Fees & Seats  |  Facts & Figures of NEET 2023.
+      - Colleges, Fees & Seats  |  Facts & Figures of NEET 2025.
       - Get E-Books on State Quota Counselling
     image: /assets\images\icons\Gear-UP-NEET.png
     mode: Online

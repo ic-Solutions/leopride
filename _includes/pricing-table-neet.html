@@ -101,7 +101,7 @@
 </div>
 
 <!-- UG Service start -->
-<div class="centeral py-3 py-md-5 hide-on-phone">
+<div class="centeral advisor-services py-3 py-md-5 hide-on-phone">
   <div class="text-center">
     <h3 class="text-gray">An innovative guide exclusively</h3>
     <h2 class="text-brand text-2xl">designed for Medical Aspirants</h2>
@@ -190,7 +190,7 @@
       </div>
     </div>
     <div class="c-1 place-items-center bg-accent hide-on-phone text-center">
-      <p class="text-white">{{item.mode}}</p>
+      <p class="text-white{% unless item.mode contains 'Tele-Support' %} advisor-mode-nowrap{% endunless %}">{{item.mode | replace: '<br>', ' '}}</p>
     </div>
     <div
       class="
@@ -237,7 +237,7 @@
     </div>
   </div>
   <p>
-    <small><em><sup>#</sup>Conditions Apply</em></small>
+    <small><em><sup>#</sup>Conditions Apply &nbsp; * For Limited Period</em></small>
   </p>
 
   <div class="text-center justify-content-center m-2">
@@ -263,10 +263,10 @@
 
 <!-- PG Service start -->
 
-<div class="centeral py-3 py-md-5 hide-on-phone">
+<div class="centeral advisor-services py-3 py-md-5 hide-on-phone">
   <div class="rows8 table-head m-2 mb-md-5">
     <div class="c-5 place-items-center bg-secondary py-4">
-      <h2 class="text-center">NEET PG Guide Services</h2>
+      <h2 class="text-center">NEET PG Counselling Package</h2>
     </div>
     <!-- <div class="c-2 place-items-center bg-secondary hide-on-phone">
       <h3>Mode of Delivery</h3>
@@ -350,7 +350,7 @@
       </div>
     </div>
     <div class="c-1 place-items-center bg-accent text-center hide-on-phone">
-      <p class="text-white">{{item.mode}}</p>
+      <p class="text-white{% unless item.mode contains 'Tele-Support' %} advisor-mode-nowrap{% endunless %}">{{item.mode | replace: '<br>', ' '}}</p>
     </div>
     <div
       class="
@@ -574,7 +574,7 @@
   <h2>Call: <a class="call-us" href="tel:9911203280">9911203280</a></h2>
 </div>
 
-<div class="hide-on-desk">
+<div class="hide-on-desk advisor-services-mobile">
   <div class="r">
     <div class="c-6">
       <section class="pricing-table pricing-table-neet py-3 py-md-5">
@@ -582,8 +582,6 @@
           <div class="table-wrapper m-3 m-md-0">
             <div class="payment-info py-3 py-md-5 text-center">
               <h2 class="table-header">NEET UG</h2>
-              <h2 class="price"><span style="text-decoration: line-through red; font-size:large;">Rs. 29,480 + GST = 34,786 /-</span>
-                <br>Rs. 24980 +GST = 29476</h2>
               <a
                 title="Buy neet under graduate package"
                 class="btn btn-danger px-4"
@@ -612,11 +610,22 @@
                 >
                 {% endif %}
                 <span class="text-center"
-                  ><strong>Mode: </strong>{{item.mode}}</span
+                  ><strong>Mode: </strong>{{item.mode | replace: '<br>', ' '}}</span
                 >
               </div>
             </div>
             {% endif %} {% endfor %}
+            <div class="r table-row">
+              <div class="c-2 text-center">
+                <img class="image" loading="lazy" src="/assets/images/icons/Complete-Tracking-and-Monitioring.png" alt="" />
+              </div>
+              <div class="c-10 d-grid align-content-center py-2">
+                <h5 class="table-title">Complete Tracking and Monitoring</h5>
+                <p class="table-description">We handhold you throughout the entire process-from start to finish, till you get admission in a medical college.</p>
+                <span class="text-center"><strong>On Demand <sup>#</sup></strong></span>
+              </div>
+            </div>
+            <p><small><em><sup>#</sup>Conditions Apply &nbsp; * For Limited Period</em></small></p>
           </div>
         </div>
       </section>
@@ -628,8 +637,6 @@
           <div class="table-wrapper m-3 m-md-0">
             <div class="payment-info py-3 py-md-5 text-center">
               <h2 class="table-header">NEET PG</h2>
-              <h2 class="price"><span style="text-decoration: line-through red; font-size:large;">Rs. 29,480 + GST = 34,786 /-</span>
-                <br>Rs. 24980 +GST = 29476</h2>
               <a
                 title="Buy neet post graduate counselling package"
                 class="btn btn-danger px-4"
@@ -658,11 +665,22 @@
                 >
                 {% endif %}
                 <span class="text-center"
-                  ><strong>Mode:</strong> {{item.mode}}</span
+                  ><strong>Mode:</strong> {{item.mode | replace: '<br>', ' '}}</span
                 >
               </div>
             </div>
             {% endif %} {% endfor %}
+            <div class="r table-row">
+              <div class="c-2 text-center">
+                <img class="image" loading="lazy" src="/assets/images/icons/Complete-Tracking-and-Monitioring.png" alt="" />
+              </div>
+              <div class="c-10 d-grid align-content-center py-2">
+                <h5 class="table-title">Complete Tracking and Monitoring</h5>
+                <p class="table-description">We handhold you throughout the entire process-from start to finish, till you get admission in a medical college.</p>
+                <span class="text-center"><strong>On Demand <sup>#</sup></strong></span>
+              </div>
+            </div>
+            <p><small><em><sup>#</sup>Conditions Apply</em></small></p>
           </div>
         </div>
       </section>

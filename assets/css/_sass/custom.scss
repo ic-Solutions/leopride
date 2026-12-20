@@ -231,6 +231,41 @@ header {
 }
 
 //about page
+.booklet-display {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.3;
+}
+.booklet-display-background {
+  position: absolute;
+  inset: 23% 0 12%;
+  border-radius: 20px;
+  background: #201169;
+  box-shadow: 0 8px 20px rgba(32, 17, 105, 0.16);
+}
+.booklet-display .booklet-cover {
+  position: absolute;
+  top: 9%;
+  left: 50%;
+  width: 39%;
+  height: auto;
+  max-width: none;
+  border: 3px solid #fff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+  transform-origin: center bottom;
+}
+.booklet-display .booklet-cover-left { transform: translateX(-95%) rotate(-18deg); }
+.booklet-display .booklet-cover-center { transform: translateX(-50%); }
+.booklet-display .booklet-cover-right { transform: translateX(-5%) rotate(18deg); }
+
+@media (min-width: 601px) {
+  .contact-form-panel {
+    position: sticky;
+    top: 20px;
+    align-self: start;
+  }
+}
+
 .class3 {
   max-width: 80%;
   margin: 0 auto;
@@ -239,6 +274,10 @@ header {
 
 .team-in-action-sldier {
   img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 946 / 703;
+    object-fit: contain;
     padding: 15px;
   }
 }
@@ -264,6 +303,59 @@ header {
   border-radius: 50%;
   border: 4px solid #333;
 }
+
+.dt-sc-team-thumb img.founder-portrait {
+  width: 150px !important;
+  max-width: 100%;
+  height: 190px !important;
+  object-fit: contain;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+// Advisor service comparisons
+.advisor-services {
+  width: 110%;
+  max-width: calc(100vw - 32px);
+  margin-left: 50%;
+  transform: translateX(-50%);
+
+  .rows8 {
+    grid-template-columns: repeat(5, minmax(0, 1.1fr)) minmax(0, 1.4fr) repeat(2, minmax(0, 0.55fr));
+    grid-gap: 6px;
+    margin-bottom: 6px !important;
+  }
+
+  .table-head > div { padding-top: 11px !important; padding-bottom: 11px !important; }
+  .table-head h2 { font-size: 1.4em; }
+
+  .rows8:not(.table-head) .c-5 > img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+  }
+
+  .rows8:not(.table-head) .c-5 > div {
+    min-height: 58px !important;
+    margin-left: 25px;
+    padding: 5px 8px 5px 36px;
+  }
+
+  .rows8 .c-2 img { width: 32px; }
+  .advisor-mode-nowrap { white-space: nowrap; }
+  .rows8 .font-bold { font-size: 1em; }
+  .rows8 p, .rows8 .features li { font-size: 0.85em; line-height: 1.35; }
+}
+
+.advisor-services-mobile .table-row {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+.advisor-services-mobile .table-title { font-size: 0.95em; }
+.advisor-services-mobile .table-description,
+.advisor-services-mobile .features li,
+.advisor-services-mobile .table-row span { font-size: 0.9em; }
 
 //homepage simple slider
 
@@ -636,6 +728,78 @@ a.control_next {
   padding-left: 0;
 }
 
+.footer-desktop-grid,
+.footer-mobile-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer-desktop-grid > .wpb_column,
+.footer-mobile-grid > .wpb_column {
+  float: none;
+}
+
+.footer-desktop-grid > .wpb_column:first-child {
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+
+.footer-desktop-grid > .wpb_column:nth-child(2),
+.footer-desktop-grid > .footer-follow-column {
+  flex: 0 0 37.5%;
+  max-width: 37.5%;
+}
+
+.footer-desktop-grid > .footer-contact-column {
+  order: 1;
+  flex: 0 0 100%;
+  max-width: 100%;
+  margin-top: 1.5rem;
+}
+
+.footer-contact-list,
+.footer-mobile-contact-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+}
+
+.footer-contact-list > .dt-sc-contact-info {
+  float: none;
+  clear: none;
+  width: calc(50% - 1rem);
+}
+
+.footer-contact-list > .dt-sc-contact-info:first-child {
+  width: 100%;
+}
+
+.footer-mobile-grid {
+  flex-direction: column;
+}
+
+.footer-mobile-grid > .footer-mobile-follow-column {
+  order: 1;
+}
+
+.footer-mobile-grid > .footer-mobile-contact-heading {
+  order: 2;
+}
+
+.footer-mobile-grid > .footer-mobile-contact-details {
+  order: 3;
+}
+
+.footer-mobile-contact-list > div {
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .footer-mobile-contact-list > div:not(:first-child) {
+    width: calc(50% - 1rem);
+  }
+}
+
 .footer-logo {
   max-width: 80% !important;
 }
@@ -783,4 +947,10 @@ a.control_next {
   @include media-query($on-palm) {
       font-size: 0.9em !important;
     }
+}
+
+.testimonials-slider .dt-sc-special-testimonial.custom-style .dt-sc-special-testimonial-images-holder .dt-sc-testimonial-image img {
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
 }
