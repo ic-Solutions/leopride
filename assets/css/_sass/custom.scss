@@ -265,6 +265,16 @@ header {
   border: 4px solid #333;
 }
 
+.dt-sc-team-thumb img.founder-portrait {
+  width: 150px !important;
+  max-width: 100%;
+  height: 190px !important;
+  object-fit: contain;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
 //homepage simple slider
 
 
