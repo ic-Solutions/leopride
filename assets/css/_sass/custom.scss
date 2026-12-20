@@ -231,6 +231,14 @@ header {
 }
 
 //about page
+@media (min-width: 601px) {
+  .contact-form-panel {
+    position: sticky;
+    top: 20px;
+    align-self: start;
+  }
+}
+
 .class3 {
   max-width: 80%;
   margin: 0 auto;
@@ -239,6 +247,10 @@ header {
 
 .team-in-action-sldier {
   img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 946 / 703;
+    object-fit: contain;
     padding: 15px;
   }
 }
@@ -274,6 +286,49 @@ header {
   border: 0;
   border-radius: 0;
 }
+
+// Advisor service comparisons
+.advisor-services {
+  width: 110%;
+  max-width: calc(100vw - 32px);
+  margin-left: 50%;
+  transform: translateX(-50%);
+
+  .rows8 {
+    grid-template-columns: repeat(5, minmax(0, 1.1fr)) minmax(0, 1.4fr) repeat(2, minmax(0, 0.55fr));
+    grid-gap: 6px;
+    margin-bottom: 6px !important;
+  }
+
+  .table-head > div { padding-top: 11px !important; padding-bottom: 11px !important; }
+  .table-head h2 { font-size: 1.4em; }
+
+  .rows8:not(.table-head) .c-5 > img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+  }
+
+  .rows8:not(.table-head) .c-5 > div {
+    min-height: 58px !important;
+    margin-left: 25px;
+    padding: 5px 8px 5px 36px;
+  }
+
+  .rows8 .c-2 img { width: 32px; }
+  .advisor-mode-nowrap { white-space: nowrap; }
+  .rows8 .font-bold { font-size: 1em; }
+  .rows8 p, .rows8 .features li { font-size: 0.85em; line-height: 1.35; }
+}
+
+.advisor-services-mobile .table-row {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+.advisor-services-mobile .table-title { font-size: 0.95em; }
+.advisor-services-mobile .table-description,
+.advisor-services-mobile .features li,
+.advisor-services-mobile .table-row span { font-size: 0.9em; }
 
 //homepage simple slider
 

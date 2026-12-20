@@ -29,7 +29,7 @@
          </div>
       </section> -->
 
-<div class="centeral py-3 py-md-5 hide-on-phone">
+<div class="centeral advisor-services py-3 py-md-5 hide-on-phone">
   <div class="text-center">
     <h3 class="text-gray">An innovative guide exclusively</h3>
     <h2 class="text-brand text-2xl">designed for Engineering Aspirants</h2>
@@ -97,7 +97,7 @@
       </div>
     </div>
     <div class="c-1 place-items-center bg-accent hide-on-phone text-center">
-      <p class="text-white">{{item.mode}}</p>
+      <p class="text-white{% unless item.mode contains 'Tele-Support' %} advisor-mode-nowrap{% endunless %}">{{item.mode | replace: '<br>', ' '}}</p>
     </div>
     <div class="
                c-2
@@ -345,7 +345,7 @@
   <h2>Call: <a class="call-us" href="tel:9911203280">9911203280</a></h2>
 </div>
 
-<div class="hide-on-desk">
+<div class="hide-on-desk advisor-services-mobile">
   <section class="pricing-table pricing-table-neet py-3 py-md-5">
     <div class="content">
       <div class="table-wrapper m-3 m-md-0">
