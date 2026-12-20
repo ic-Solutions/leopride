@@ -21,7 +21,7 @@ permalink: /contact/
         </div>
         <div class="wpb_text_column wpb_content_element">
           <div class="wpb_wrapper">
-            <p style="text-align: center">We Are Ready to Help You 24/7</p>
+            <p style="text-align: center">We're Just a Step Away</p>
           </div>
         </div>
       </div>
@@ -30,7 +30,7 @@ permalink: /contact/
 
   <div class="row">
     <div class="py-3 py-md-5 grid-2">
-      <div class="px-5 px-md-0" data-delay="0">
+      <div class="px-5 px-md-0 contact-form-panel" data-delay="0">
         <div class="vc_column-inner mb-4">
           <div class="wpb_wrapper">
             <div class="wpb_text_column wpb_content_element">
@@ -58,142 +58,7 @@ permalink: /contact/
                       dir="ltr"
                     >
                       <div class="screen-reader-response"></div>
-                      <form
-                        action="/contact-form-mail-sender.php"
-                        method="POST"
-                        class="wpcf7-form"
-                        novalidate="novalidate"
-                      >
-                        <div class="columns full">
-                          <div class="columns full">
-                            <div class="field">
-                              <label>Name<em>*</em></label
-                              ><span class="wpcf7-form-control-wrap your-name"
-                                ><input
-                                  type="text"
-                                  name="name"
-                                  value=""
-                                  size="40"
-                                  class="
-                                    wpcf7-form-control
-                                    wpcf7-text
-                                    wpcf7-validates-as-required
-                                  "
-                                  aria-required="true"
-                                  aria-invalid="false"
-                              /></span>
-                              <p class="info-tip"></p>
-                            </div>
-                          </div>
-
-                          <div class="columns full">
-                            <div class="field">
-                              <label><br />Email<em>*</em></label
-                              ><span class="wpcf7-form-control-wrap your-email"
-                                ><input
-                                  type="email"
-                                  name="email"
-                                  value=""
-                                  size="40"
-                                  class="
-                                    wpcf7-form-control
-                                    wpcf7-text
-                                    wpcf7-email
-                                    wpcf7-validates-as-required
-                                    wpcf7-validates-as-email
-                                  "
-                                  aria-required="true"
-                                  aria-invalid="false"
-                              /></span>
-                              <p class="info-tip"></p>
-                            </div>
-                          </div>
-
-                          <div class="columns full">
-                            <div class="field">
-                              <label><br />Phone<em>*</em></label
-                              ><span class="wpcf7-form-control-wrap tel-717"
-                                ><input
-                                  type="tel"
-                                  name="phone"
-                                  value=""
-                                  size="40"
-                                  class="
-                                    wpcf7-form-control
-                                    wpcf7-text
-                                    wpcf7-tel
-                                    wpcf7-validates-as-required
-                                    wpcf7-validates-as-tel
-                                  "
-                                  aria-required="true"
-                                  aria-invalid="false"
-                              /></span>
-                              <p class="info-tip"></p>
-                            </div>
-                          </div>
-
-                          <div class="columns full">
-                            <div class="field">
-                              <label><br />Subject<em>*</em></label
-                              ><span
-                                class="wpcf7-form-control-wrap your-subject"
-                                ><input
-                                  type="text"
-                                  name="subject"
-                                  value=""
-                                  size="40"
-                                  class="
-                                    wpcf7-form-control
-                                    wpcf7-text
-                                    wpcf7-validates-as-required
-                                  "
-                                  aria-required="true"
-                                  aria-invalid="false"
-                              /></span>
-                              <p class="info-tip"></p>
-                            </div>
-                          </div>
-
-                          <div class="columns full">
-                            <div class="field">
-                              <label><br />Your Message<em>*</em></label
-                              ><span class="wpcf7-form-control-wrap your-msg">
-                                <textarea
-                                  name="message"
-                                  cols="40"
-                                  rows="5"
-                                  class="
-                                    wpcf7-form-control
-                                    wpcf7-textarea
-                                    wpcf7-validates-as-required
-                                  "
-                                  aria-required="true"
-                                  aria-invalid="false"
-                                ></textarea>
-                              </span>
-                              <p class="info-tip"></p>
-                            </div>
-                          </div>
-
-                          <div class="columns two">
-                            <div class="field">
-                              <label></label
-                              ><input
-                                name="submit"
-                                type="submit"
-                                value="Send"
-                                class="px-4 mt-3"
-                              />
-                              <p class="info-tip"></p>
-                            </div>
-                          </div>
-                          <div class="columns two"></div>
-                          <div class="columns two"></div>
-                          <div class="columns two"></div>
-                          <div class="columns two"></div>
-                          <div class="columns two"></div>
-                        </div>
-                      </form>
+                      {% include contact-form.html %}
                     </div>
                   </div>
                 </div>
