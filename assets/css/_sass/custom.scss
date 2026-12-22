@@ -272,11 +272,19 @@ header {
   padding-bottom: 2rem;
 }
 
+@media (min-width: 1200px) {
+  .seminar-intro-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+
 .team-in-action-sldier {
   img {
     width: 100%;
     height: auto;
-    aspect-ratio: 946 / 703;
+    aspect-ratio: 946 / 702;
     object-fit: contain;
     padding: 15px;
   }
@@ -896,6 +904,14 @@ a.control_next {
 
 // study abroad page
 .flags {
+  .ult-carousel-6009475655e91812159e37 .slick-list {
+    cursor: grab;
+
+    &:active {
+      cursor: grabbing;
+    }
+  }
+
   .dt-sc-image-caption .dt-sc-image-content {
     margin: 0 !important;
   }
