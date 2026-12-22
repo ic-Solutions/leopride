@@ -301,12 +301,13 @@ layout: compress
             <script>
                      jQuery(document).ready(function ($) {
                       if( typeof jQuery('.ult-carousel-6009475655e91812159e37').slick == "function"){
-                        $('.ult-carousel-6009475655e91812159e37').slick({dots: false,autoplay: true,autoplaySpeed: 3000,speed: 900,infinite: true,arrows: false,slidesToScroll:5,slidesToShow:5,swipe: true,draggable: true,touchMove: true,pauseOnHover: true,pauseOnFocus: false,responsive: [
+                        var countryCarousel = $('.ult-carousel-6009475655e91812159e37');
+                        countryCarousel.slick({dots: false,autoplay: true,autoplaySpeed: 0,speed: 6000,cssEase: 'linear',infinite: true,arrows: false,slidesToScroll:1,slidesToShow:5,swipe: true,draggable: true,touchMove: true,waitForAnimate: false,pauseOnHover: true,pauseOnFocus: false,responsive: [
                           {
                             breakpoint: 1026,
                             settings: {
                             slidesToShow: 5,
-                            slidesToScroll: 5,  
+                            slidesToScroll: 1,
                             }
                           },
                           {
@@ -326,6 +327,22 @@ layout: compress
                         ],pauseOnDotsHover: true,customPaging: function(slider, i) {
                                     return '<i type="button" style= "color:#333333;" class="ultsl-record" data-role="none"></i>';
                                  },});
+                        var countryDragging = false;
+                        var countryResumeTimer;
+                        countryCarousel.on('pointerdown', function () {
+                          countryDragging = true;
+                          window.clearTimeout(countryResumeTimer);
+                          countryCarousel.slick('slickPause');
+                          countryCarousel.slick('slickSetOption', 'speed', 300, false);
+                        });
+                        $(document).on('pointerup pointercancel', function () {
+                          if (!countryDragging) return;
+                          countryDragging = false;
+                          countryResumeTimer = window.setTimeout(function () {
+                            countryCarousel.slick('slickSetOption', 'speed', 6000, false);
+                            countryCarousel.slick('slickPlay');
+                          }, 400);
+                        });
                       }
                      });
                   </script>
