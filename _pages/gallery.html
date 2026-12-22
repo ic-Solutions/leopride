@@ -25,7 +25,9 @@ permalink: /gallery/
                   <ul class="gallery-tabs">
                      <li><a href="javascript:rudrSwitchTab('tb_1', 'content_1');" id="tb_1" class="tabmenu active">Going International</a></li>
                      <li><a href="javascript:rudrSwitchTab('tb_2', 'content_2');" id="tb_2" class="tabmenu">Guidance Across Country</a></li>
+                     {% comment %}
                      <li><a href="javascript:rudrSwitchTab('tb_3', 'content_3');" id="tb_3" class="tabmenu">NEET PG Info Sessions</a></li>
+                     {% endcomment %}
                      <li><a href="javascript:rudrSwitchTab('tb_4', 'content_4');" id="tb_4" class="tabmenu">Seminars and Workshops</a></li>
                      <li><a href="javascript:rudrSwitchTab('tb_5', 'content_5');" id="tb_5" class="tabmenu">Happy Clients</a></li>
                   </ul>
@@ -48,6 +50,7 @@ permalink: /gallery/
                         {% endfor %}
                      </div>
                   </div>   
+                  {% comment %}
                   <div id="content_3" class="tabcontent" style="display:none;">
                      <div class="image-grid">
                         {% for item in site.data.gallery.neet %}
@@ -56,7 +59,8 @@ permalink: /gallery/
                            </a>
                         {% endfor %}
                      </div>
-                  </div>                    
+                  </div>
+                  {% endcomment %}
                   <div id="content_4" class="tabcontent" style="display:none;">
                      <div class="image-grid">
                         {% for item in site.data.gallery.seminars %}
