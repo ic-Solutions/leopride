@@ -765,17 +765,25 @@ a.control_next {
   margin-top: 1.5rem;
 }
 
+.footer-contact-column > .vc_column-inner {
+  margin-left: 0 !important;
+}
+
 .footer-contact-list,
 .footer-mobile-contact-list {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 2rem;
+  width: 100%;
+  min-width: 0;
 }
 
 .footer-contact-list > .dt-sc-contact-info {
   float: none;
   clear: none;
   width: calc(50% - 1rem);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .footer-contact-list > .dt-sc-contact-info:first-child {
@@ -800,6 +808,8 @@ a.control_next {
 
 .footer-mobile-contact-list > div {
   width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 @media (min-width: 600px) {
